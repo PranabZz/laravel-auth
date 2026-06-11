@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.writerspace.app",
+      "sha256_cert_fingerprints": [
+        "57:02:22:C2:C2:F1:7F:00:B2:B7:DE:DD:CB:17:D1:AA:D6:BD:02:BA:20:29:42:8E:B1:3D:09:4A:00:19:10:E9"
+      ]
+    }
+  }
+]
